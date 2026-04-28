@@ -74,13 +74,13 @@ MQTT, Prometheus, Grafana
 
 - Email: career.aalokmehra@gmail.com  
 - LinkedIn: https://linkedin.com/in/aalok-mehra  
-- GitHub: https://github.com/YOUR_USERNAME  
+- GitHub: https://github.com/alokmehra02  
 
 ---
 
 ## ⚙️ Setup (Optional)
 
 ```bash
-git clone <your-repo>
+git clone https://github.com/alokmehra02/my-portfolio.git
 npm install
 npm start
